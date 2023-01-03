@@ -1,1 +1,2 @@
-### Itt lesz a wiki!
+### ID Checker 
+Ez lenne a félév végi csoportos projektünk
