@@ -3,11 +3,40 @@ Ez lenne a félév végi csoportos projektünk
 
 
 ## Verziózás
-
+Leült és megírta 
+Odahányta
 
 ## Funkciók
+Adatbázis létrehozása
+Adatbázis feltöltése adatokkal
+Adatok törlése
 
 
 ## CreateUserPage
+.xd fájlként a repository-ban megtalálható
 
 ## User
+(adott user felépítése, tulajdonságai,  konstruktorai)
+Tulajdonságai/felépítése:
+-int ID
+-String name
+-String username
+-String password
+-String email
+-Date birthDate
+-String birthplace
+-Sex sex;
+-boolean active
+-boolean isMom
+-String GirlName
+-Nationality nationality
+
+Konstruktorai:
+
+-User(String name, String username, String password, String email, Date birthDate, String birthplace, String sex, boolean active, boolean isMom, String girlName, String nationality)
+
+-User(int id, String name, String username, String password, String email, Date birthDate, String birthplace, Sex sex, boolean active, boolean isMom, String girlName, Nationality nationality)
+
+Az ER diagramm megtalálható a repository-ban.
+
+
