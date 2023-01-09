@@ -3,13 +3,15 @@ Ez lenne a félév végi csoportos projektünk
 
 
 ## Verziózás
-Leült és megírta 
-Odahányta
+A program 1.0-s verziója elkészült.
 
 ## Funkciók
 Adatbázis létrehozása
+
 Adatbázis feltöltése adatokkal
+
 Adatok törlése
+
 
 
 ## CreateUserPage
