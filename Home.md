@@ -42,3 +42,8 @@ Konstruktorai:
 Az ER diagramm megtalálható a repository-ban.
 
 
+## Tesztek
+Az összes teszt megtalálható a repository-ban az src/main/test/Postman mappában.
+
+
+
