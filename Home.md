@@ -46,4 +46,43 @@ Az ER diagramm megtalálható a repository-ban.
 Az összes teszt megtalálható a repository-ban az src/main/test/Postman mappában, de lentebb is megtekinthetőek.
 ![](https://raw.githubusercontent.com/Chaturbate-Team/IDC-Checker/master/src/main/test/Postman/Postman1.jpg)
 
+Endpoint neve: get/userbyidc<br/>
+Bemenő paraméter: nincs<br/>
+Ha sikeres a fentebb látható jön vissza<br/>
+Ha sikertelen bad request<br/>
+
+
+![](https://raw.githubusercontent.com/Chaturbate-Team/IDC-Checker/master/src/main/test/Postman/Postman2.jpg)
+
+Endpoint neve: get/idcards<br/>
+Bemenő paraméter: nincs<br/>
+Ha sikeres a fentebb látható jön vissza<br/>
+Ha sikertelen bad request<br/>
+
+
+![](https://raw.githubusercontent.com/Chaturbate-Team/IDC-Checker/master/src/main/test/Postman/Postman3.jpg)
+
+Endpoint neve: get/users<br/>
+Bemenő paraméter: nincs<br/>
+Ha sikeres a fentebb látható jön vissza<br/>
+Ha sikertelen bad request<br/>
+
+
+![](https://raw.githubusercontent.com/Chaturbate-Team/IDC-Checker/master/src/main/test/Postman/Postman4.jpg)
+
+Endpoint neve: delete/user<br/>
+Bemenő paraméter: UserId<br/>
+Ha sikeres a fentebb látható jön vissza<br/>
+Ha sikertelen bad request<br/>
+
+
+![](https://raw.githubusercontent.com/Chaturbate-Team/IDC-Checker/master/src/main/test/Postman/Postman5.jpg)
+
+Endpoint neve: get/users<br/>
+Bemenő paraméter: nincs<br/>
+Ha sikeres a fentebb látható jön vissza<br/>
+Ha sikertelen bad request<br/>
+
+
+
 
