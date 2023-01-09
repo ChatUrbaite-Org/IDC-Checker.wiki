@@ -18,7 +18,7 @@ Adatok törlése
 .xd fájlként a repository-ban megtalálható
 
 ## User
-(adott user felépítése, tulajdonságai,  konstruktorai)
+
 Tulajdonságai/felépítése:
 -int ID
 -String name
