@@ -84,5 +84,7 @@ Ha sikeres a fentebb látható jön vissza<br/>
 Ha sikertelen bad request<br/>
 
 
-
+## Átlagos válaszidő és szórás
+Átlagos válaszidő: 42 ms <br/>
+Szórás: 32
 
